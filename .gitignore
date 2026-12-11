@@ -6,3 +6,4 @@ liquibase.properties
 data/
 *.p8
 *.pub
+dbdoc/

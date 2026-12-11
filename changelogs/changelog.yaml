@@ -1,22 +1,4 @@
 databaseChangeLog:
-  -  changeSet:
-      id:  initial_tag_v0
-      author:  pipeline_onboarding
-      comment: "This tag will be used by the rollback by label functionality."
-      labels: "initial_tag_v0,jira-0000"
-      changes:
-      -  tagDatabase:
-          tag:  initial_tag_v0
-          
-  -  changeSet:
-      id:  initial_tag_v1
-      author:  pipeline_onboarding
-      comment: "This tag will be replaced on the first pipeline run."
-      labels: "initial_tag_v1,jira-0000"
-      changes:
-      -  tagDatabase:
-          tag:  initial_tag_v1
-
   - includeAll:
       path: sequences
       relativeToChangelogFile: true
@@ -29,16 +11,6 @@ databaseChangeLog:
 
   - includeAll:
       path: views
-      relativeToChangelogFile: true
-      errorIfMissingOrEmpty: false
-
-  - includeAll:
-      path: materializedviews
-      relativeToChangelogFile: true
-      errorIfMissingOrEmpty: false
-
-  - includeAll:
-      path: dynamictables
       relativeToChangelogFile: true
       errorIfMissingOrEmpty: false
       
@@ -55,10 +27,4 @@ databaseChangeLog:
   - includeAll:
       path: data
       relativeToChangelogFile: true
-      errorIfMissingOrEmpty: false      
-      
-  - includeAll:
-      path: issues
-      relativeToChangelogFile: true
-      errorIfMissingOrEmpty: false      
-      
+      errorIfMissingOrEmpty: false
